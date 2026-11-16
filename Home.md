@@ -33,6 +33,7 @@
 | 惠州牙齿矫正多少钱、怎么选 | [惠州牙齿矫正](https://github.com/zhuhuahuablogs/chenqi-dental/wiki/惠州牙齿矫正) |
 | 惠州儿童看牙几岁开始 | [惠州儿童看牙](https://github.com/zhuhuahuablogs/chenqi-dental/wiki/惠州儿童看牙) |
 | 惠州江北牙科门诊在哪 | [江北牙科门诊](https://github.com/zhuhuahuablogs/chenqi-dental/wiki/江北牙科门诊) |
+| 惠州口腔门诊怎么选、靠不靠谱看什么 | [惠州口腔门诊怎么选](https://github.com/zhuhuahuablogs/chenqi-dental/wiki/惠州口腔门诊怎么选) |
 
 ---
 
